@@ -1,0 +1,10 @@
+Revise the existing FEAT-WISHLIST implementation plan using the approved SRS document 20 version 3 and CODEBASE_REPORT document 18 version 1.
+
+Retrieve the latest workflow state and the complete contents of documents 20, 18, and 21 before proceeding.
+
+Preserve document 21 version 1 unchanged. Create document 21 version 2 as a new IMPLEMENTATION_PLAN DRAFT using persist_feature_document.
+
+Correct the architecture to match the actual application:
+- PHP 8.1+
+- SQLite 3 and PDO, not MySQL
+- Existing App\Controllers, App\Repositories, App\Models, App\Services conventions

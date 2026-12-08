@@ -1,0 +1,26 @@
+Revise the existing FEAT-WISHLIST implementation plan using the approved SRS document 20 version 3 and CODEBASE_REPORT document 18 version 1.
+
+Retrieve the latest workflow state and the complete contents of documents 20, 18, and 21 before proceeding.
+
+Preserve document 21 version 1 unchanged. Create document 21 version 2 as a new IMPLEMENTATION_PLAN DRAFT using persist_feature_document.
+
+Correct the architecture to match the actual application:
+- PHP 8.1+
+- SQLite 3 and PDO, not MySQL
+- Existing App\Controllers, App\Repositories, App\Models, App\Services conventions
+- Authentication through $_SESSION['user']
+- Existing paths: src/Repositories/Database.php, routes.php, src/Views/layouts/header.php, src/Views/partials/product_card.php, and assets/js/app.js.
+
+Use only FR-001, FR-002, FR-003 and AC-001 through AC-004 for requirements traceability. Do not invent requirement IDs.
+
+Separate confirmed requirements from proposed technical recommendations. Do not treat authenticated-user database persistence, guest-to-account merging, header counters, or a drawer as approved requirements.
+
+Mark authenticated wishlist persistence and guest-to-account synchronization as unresolved decisions unless supported by the approved documents. Do not assume database foreign keys or customer-session mappings without inspecting the actual schema and authentication implementation.
+
+Include SQLite-compatible database and migration considerations, guest localStorage persistence, security, detailed testing, deployment, assumptions, dependencies, risks, and unresolved decisions.
+
+Remove unsupported MySQL, PSR-4, and incorrect file-path assumptions. Do not add unapproved functionality such as move-to-cart.
+
+Do not modify application source code, alter approved documents, approve any document, or begin development.
+
+After persisting version 2, retrieve workflow state and verify the document ID, version, DRAFT status, and complete content. Report honestly if any step cannot be completed.

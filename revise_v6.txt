@@ -1,0 +1,11 @@
+Revise FEAT-WISHLIST implementation plan document 25 version 5. Retrieve the latest workflow state and approved source documents first. Preserve all existing versions unchanged. Create a new IMPLEMENTATION_PLAN DRAFT using persist_feature_document.
+
+Address these corrections:
+1. Make the wishlist_items database migration conditional on explicit approval of authenticated-user database persistence. Do not schedule it as a confirmed task yet.
+2. Do not assume the structure of $_SESSION['user'] or its mapping to customers. Require code inspection first.
+3. Expand guest localStorage design: stable storage key, product ID validation, deduplication, deleted/unavailable products, storage-unavailable handling, page navigation and browser restart persistence.
+4. Add explicit tests for guest saving, viewing, browser restart persistence, page navigation, duplicate saves, and invalid/deleted product IDs.
+5. Use only approved SRS requirements FR-001 to FR-003 and AC-001 to AC-004.
+6. Keep authenticated database persistence and guest-to-account merging as unresolved decisions.
+
+Do not modify application source code or approved documents. Do not approve any plan or begin development. Persist the complete revision as DRAFT, retrieve workflow state, and verify the new document ID, version, status, and content. Report failures honestly.

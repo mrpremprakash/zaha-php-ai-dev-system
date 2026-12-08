@@ -1,0 +1,6 @@
+
+Remove unsupported MySQL, PSR-4, and incorrect file-path assumptions. Do not add unapproved functionality such as move-to-cart.
+
+Do not modify application source code, alter approved documents, approve any document, or begin development.
+
+After persisting version 2, retrieve workflow state and verify the document ID, version, DRAFT status, and complete content. Report honestly if any step cannot be completed.

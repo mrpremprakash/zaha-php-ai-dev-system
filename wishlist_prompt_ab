@@ -1,0 +1,10 @@
+- Authentication through $_SESSION['user']
+- Existing paths: src/Repositories/Database.php, routes.php, src/Views/layouts/header.php, src/Views/partials/product_card.php, and assets/js/app.js.
+
+Use only FR-001, FR-002, FR-003 and AC-001 through AC-004 for requirements traceability. Do not invent requirement IDs.
+
+Separate confirmed requirements from proposed technical recommendations. Do not treat authenticated-user database persistence, guest-to-account merging, header counters, or a drawer as approved requirements.
+
+Mark authenticated wishlist persistence and guest-to-account synchronization as unresolved decisions unless supported by the approved documents. Do not assume database foreign keys or customer-session mappings without inspecting the actual schema and authentication implementation.
+
+Include SQLite-compatible database and migration considerations, guest localStorage persistence, security, detailed testing, deployment, assumptions, dependencies, risks, and unresolved decisions.
